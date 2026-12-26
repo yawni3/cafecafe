@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "appVersion": "1.1.0",
+  "generatedAt": "2026-12-26T00:00:00.000Z",
+  "assets": [
+    {
+      "id": "sticker_pack_01",
+      "version": 1,
+      "url": "https://cdn.jsdelivr.net/gh/<kullanici-adin>/game-assets@main/assets/stickers/pack_01_v1.zip",
+      "minPlan": "basic_65"
+    }
+  ]
+}
